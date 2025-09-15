@@ -1,0 +1,14 @@
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\bin\Debug\net8.0\cadastroCliente.exe
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\bin\Debug\net8.0\cadastroCliente.deps.json
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\bin\Debug\net8.0\cadastroCliente.runtimeconfig.json
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\bin\Debug\net8.0\cadastroCliente.dll
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\bin\Debug\net8.0\cadastroCliente.pdb
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\obj\Debug\net8.0\cadastroCliente.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\obj\Debug\net8.0\cadastroCliente.AssemblyInfoInputs.cache
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\obj\Debug\net8.0\cadastroCliente.AssemblyInfo.cs
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\obj\Debug\net8.0\cadastroCliente.csproj.CoreCompileInputs.cache
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\obj\Debug\net8.0\cadastroCliente.dll
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\obj\Debug\net8.0\refint\cadastroCliente.dll
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\obj\Debug\net8.0\cadastroCliente.pdb
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\obj\Debug\net8.0\cadastroCliente.genruntimeconfig.cache
+C:\Users\Elaine Santos\Downloads\Exercicios C#\CadastroCliente\CadastroCliente\obj\Debug\net8.0\ref\cadastroCliente.dll

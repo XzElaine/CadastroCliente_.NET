@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Elaine Santos\\Downloads\\Exercicios C#\\CadastroCliente\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{97B323AC-CCD6-434C-9296-0B444ECFFB0D}|CadastroCliente\\cadastroCliente.csproj|c:\\users\\elaine santos\\downloads\\exercicios c#\\cadastrocliente\\cadastrocliente\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B323AC-CCD6-434C-9296-0B444ECFFB0D}|CadastroCliente\\cadastroCliente.csproj|solutionrelative:cadastrocliente\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{97B323AC-CCD6-434C-9296-0B444ECFFB0D}|CadastroCliente\\cadastroCliente.csproj|c:\\users\\elaine santos\\downloads\\exercicios c#\\cadastrocliente\\cadastrocliente\\model\\clientemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{97B323AC-CCD6-434C-9296-0B444ECFFB0D}|CadastroCliente\\cadastroCliente.csproj|solutionrelative:cadastrocliente\\model\\clientemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienteModel.cs",
+              "DocumentMoniker": "C:\\Users\\Elaine Santos\\Downloads\\Exercicios C#\\CadastroCliente\\CadastroCliente\\Model\\ClienteModel.cs",
+              "RelativeDocumentMoniker": "CadastroCliente\\Model\\ClienteModel.cs",
+              "ToolTip": "C:\\Users\\Elaine Santos\\Downloads\\Exercicios C#\\CadastroCliente\\CadastroCliente\\Model\\ClienteModel.cs",
+              "RelativeToolTip": "CadastroCliente\\Model\\ClienteModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-15T01:14:49.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Elaine Santos\\Downloads\\Exercicios C#\\CadastroCliente\\CadastroCliente\\Program.cs",
+              "RelativeDocumentMoniker": "CadastroCliente\\Program.cs",
+              "ToolTip": "C:\\Users\\Elaine Santos\\Downloads\\Exercicios C#\\CadastroCliente\\CadastroCliente\\Program.cs*",
+              "RelativeToolTip": "CadastroCliente\\Program.cs*",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAIwLAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-14T21:01:58.649Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
